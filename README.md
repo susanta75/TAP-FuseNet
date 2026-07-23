@@ -1,6 +1,6 @@
-# An Instrument for Small Polyp Localization in Colonoscopy Images Using a Task-Aware Progressive Fusion Network (TAPFuseNet) 🚀
+# Task-Aware Progressive Fusion Network (TAP-FuseNet) 🚀
 
-Official implementation of **TAPFuseNet**, a **small polyp segmentation model** for colonoscopy images.
+Official implementation of **TAP-FuseNet**, a **small polyp segmentation model** for colonoscopy images.
 
 ## 🔗 Quick Links
 
