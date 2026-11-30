@@ -180,7 +180,7 @@ if __name__ == "__main__":
     start_epoch = 1
     
     trainLoader = getSODDataloader(args.data_path, args.batch_size, args.num_workers, 'train', img_size=args.img_size)
-    valLoader = getSODDataloader(args.data_path, 1, args.num_workers, 'test', img_size=args.img_size)
+    valLoader = getSODDataloader(args.data_path, 1, args.num_workers, 'val', img_size=args.img_size)
 
     loss_func = LossFunc
     hungry_param = []
