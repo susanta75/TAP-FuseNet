@@ -26,13 +26,16 @@ pip install -r requirements.txt
 
 ## 📚 Dataset Preparation (PraNet Setup)
 
-This project follows the **PraNet-style dataset organization**.
+This project follows the **PraNet-style dataset organization**, with an additional `val/` split for model selection.
 
 ```text
 dataset/
   SOD/
     Kvasir/
       train/
+        image/
+        mask/
+      val/
         image/
         mask/
       test/
@@ -51,6 +54,8 @@ dataset/
         image/
         mask/
 ```
+
+`train/` is used for training, `val/` for checkpoint selection during training, and `test/` only for final evaluation in `evaluation.py`.
 
 If you download dataset files from Drive, extract and place them exactly as above.
 
