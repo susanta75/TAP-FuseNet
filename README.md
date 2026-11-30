@@ -24,9 +24,9 @@ Official implementation of **TAP-FuseNet**, a **small polyp segmentation model**
 pip install -r requirements.txt
 ```
 
-## 📚 Dataset Preparation (PraNet Setup)
+## 📚 Dataset Preparation 
 
-This project follows the **PraNet-style dataset organization**, with an additional `val/` split for model selection.
+
 
 ```text
 dataset/
